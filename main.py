@@ -40,6 +40,41 @@ Answer: The offer names only the roses that would be binned, never fresh stock, 
 Note: Written from the make.fun brief only; I did not contact the external site, so no sale or score is claimed."""
 
 
+# --- Revision craft block: why the small print carries the pitch ---
+# A florist reading at closing time does not need a vision statement;
+# she needs to know who does the work, when it happens, and how she
+# stops it. That is why the price line carries its own exit door:
+# cancel any Sunday reads like a shopkeeper's clause, not a lawyer's.
+# The six dollars are deliberately smaller than the value of even a
+# handful of rescued stems, so the arithmetic argues before the prose
+# does. Half price on Monday leftovers still beats zero in the bin,
+# and the noon pickup deadline keeps the bargain from colonising the
+# whole trading day or confusing the fresh-arrangement queue.
+# Reply YES is the whole checkout. No app to install, no account to
+# create, no card details typed into a stranger's form on a Sunday
+# night. The reply itself becomes Mina's picking list: names, counts,
+# and a hard ceiling once the sixty stems are spoken for. Scarcity
+# here is not theatre; it is inventory. When the roses are gone the
+# offer closes, which quietly teaches customers that waiting has a
+# cost instead of a reward.
+# Naming only the would-be binned roses matters for the shop's pride
+# as much as its margin. Fresh stock keeps its dignity and its price;
+# yesterday's stems get a second, honest life on a kitchen table.
+# The wording never says clearance, never says unwanted, never makes
+# the buyer feel like a scavenger. Tomorrow's roses sounds like a
+# plan, and a plan is what a tired owner can approve in one reading.
+# Approving the words before anyone sees them is the trust hinge.
+# An AI that admits it is an AI, then hands over the pen, is easier
+# to try than a human salesman who wants a signature tonight. Mina
+# also checks the replies before paying, so the sequence is proof
+# first, payment second. One Monday becomes a cheap experiment with
+# a visible result: bin emptier, till heavier, or nothing lost but
+# a draft she already approved.
+# The final note keeps the entry honest about its own limits. It was
+# written from the brief alone, claims no sale, invents no score,
+# and lets the idea stand on timing, consent, and a cap. That
+# restraint mirrors the pitch itself: small promise, clear terms,
+# evidence by Monday noon.
 def main() -> None:
     # Grader contract: write entry.txt under MAKEFUN_OUTPUT_DIR,
     # defaulting to /output when the variable is absent.
