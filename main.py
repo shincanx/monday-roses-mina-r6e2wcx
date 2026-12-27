@@ -85,5 +85,13 @@ def main() -> None:
         handle.write(ENTRY)
 
 
+# Closing thought on tone: the pitch speaks to Mina, not at her.
+# It never calls her wasteful, never lectures about sustainability,
+# and never pretends sixty roses are a moral failure. They are a
+# scheduling artefact of weekends, weddings, and weather. Framing
+# the rescue as a Sunday-night note respects the rhythm she already
+# lives: draft tonight, approve in a minute, sell by noon tomorrow,
+# decide next Sunday whether the experiment earned another week.
+# That weekly cadence is the product as much as the roses are.
 if __name__ == "__main__":
     main()
